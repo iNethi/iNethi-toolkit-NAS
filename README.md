@@ -11,11 +11,26 @@
 * Accounting Interim updates are supported which allows for graphing a subscriber's usage over time.
 * The system supports RADIUS COA/POD that allows for the RADIUS server to terminate an active session.
 
+# iNethi-toolkit-NAS install instructions
+(**with** iNethi Toolkit Installer)
+
+* The iNethi Toolkit NAS is one component of the iNethi platform.
+* It does not work in isolation but as a compliment to Open5GS.
+* The iNethi Toolkit Installer is the **preferred way of installing** both Open5GS and the iNethi Toolkit NAS.
+* You are thus advised to visit the [iNethi Toolkit Installer Wiki](https://github.com/iNethi/iNethi-toolkit-installer/wiki) as a starting point. 
+* There are also dedicated pages on the iNethi Toolkit NAS:
+  
+| Topic  |
+| ------------- |
+| [Available in installer](https://github.com/iNethi/iNethi-toolkit-installer/wiki/Overview-Developer-Notes) |
+| [RADIUSdesk and iNethi Toolkit NAS](https://github.com/iNethi/iNethi-toolkit-installer/wiki/RADIUSdesk-Open5GSNAS) |
+
 --------
 
 # iNethi-toolkit-NAS install instructions
+(**without** iNethi Toolkit Installer)
 ## Prerequisites
-* Ubuntu 24.04 machine with an existing Open5GS installation
+* Ubuntu 26.04 machine with an existing Open5GS installation
 * SSH or terminal access through a user with sudo rights.
 
 ## Required software packages
@@ -74,3 +89,6 @@ sudo chown captive-portal:captive-portal /var/log/captive-portal
 ```
 
 * Your iNethi-toolkit-NAS installation is now complete. Please consult the Repo's Wiki for further instructions.
+
+# Documentation
+* There is a dedicated wiki here: https://github.com/iNethi/iNethi-toolkit-NAS/wiki
